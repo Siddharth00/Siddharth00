@@ -1,16 +1,17 @@
-## Hi there 👋
+# Siddharth Mishra
 
-<!--
-**Siddharth00/Siddharth00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Lead Engineer in Hyderabad. 10+ years building React, TypeScript
+and Node.js platforms.
 
-Here are some ideas to get you started:
+## What I do
+- Lead engineering on an enterprise employee-transport platform
+  (~200 clients), migrating it to a modular Next.js + Bun/Elysia architecture
+- Build AI agent tooling with Claude Code and the Anthropic SDK
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open source
+- **[agent-revamp-skills](https://github.com/Siddharth00/agent-revamp-skills)**: migration skills for AI coding agents
+- **[claude-setup-cli](https://github.com/Siddharth00/claude-setup-cli)**: scaffolds Claude Code config for any project
+- **[service-booking](https://github.com/Siddharth00/service-booking)**: a system-design handbook on concurrency and races
+
+## Stack
+TypeScript · React · Next.js · Node.js · MongoDB · PostgreSQL · AWS · Docker
